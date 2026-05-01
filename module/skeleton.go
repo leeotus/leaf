@@ -3,10 +3,11 @@ package module
 import (
 	"time"
 
-	"github.com/name5566/leaf/chanrpc"
-	"github.com/name5566/leaf/console"
-	g "github.com/name5566/leaf/go"
-	"github.com/name5566/leaf/timer"
+	"leaf/chanrpc"
+	"leaf/console"
+
+	g "leaf/go"
+	"leaf/timer"
 )
 
 type Skeleton struct {

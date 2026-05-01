@@ -4,7 +4,7 @@ import (
 	"leaf/module"
 	"leaf/server/conf"
 
-	"github.com/name5566/leaf/chanrpc"
+	"leaf/chanrpc"
 )
 
 func NewSkeleton() *module.Skeleton {

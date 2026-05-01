@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"leaf"
 	lconf "leaf/conf"
 	"leaf/server/conf"
@@ -15,6 +16,8 @@ func main() {
 	lconf.LogFlag = conf.LogFlag
 	lconf.ConsolePort = conf.Server.ConsolePort
 	lconf.ProfilePath = conf.Server.ProfilePath
+
+	fmt.Println("leaf server starting ...")
 
 	leaf.Run(
 		game.Module,
